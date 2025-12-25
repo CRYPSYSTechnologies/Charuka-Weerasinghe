@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charuka Weerasinghe | ICT Instructor</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="icon" href="img/logo_white_transparent.png">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Splash Screen -->
+    <div id="splash-screen">
+        <div class="splash-content">
+            <img src="img/logo_color_transparent.png" alt="Charuka Weerasinghe Logo"
+                onerror="this.onerror=null; this.src='https://via.placeholder.com/150';">
+        </div>
+        <div class="splash-subtitle">
+            Charuka Weerasinghe
+        </div>
+        <div class="splash-loading">
+            <img src="img/book.gif" alt="Loading">
+        </div>
+        <div class="splash-footer">
+            Powered By Crypsys Technologies <img src="img/crypsys_icon_original.png" alt="Crypsys Icon"
+                style="width: 20px;">
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#"><img src="img/logo_color_transparent.png" alt="Logo"></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#free-lessons">Free Lessons</a></li>
+                <li><a href="#mind-map">Mind Map</a></li>
+                <li><a href="#login" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.9rem;">Login</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div id="bg-canvas"></div> <!-- Three.js Canvas Container -->
+
+        <div class="container hero-content">
+            <h1 class="hero-title">
+                <span class="hero-charuka">CHARUKA</span>
+                <span class="hero-weerasinghe">WEERASINGHE</span>
+            </h1>
+        </div>
+
+        <div class="hero-layer3">
+            <!-- Floating Elements -->
+            <div class="person-image" style="position: absolute; bottom: 0; left: 10%; height: 85vh; z-index: 2;">
+                <!-- Placeholder for person image -->
+                <img src="img/person.png" alt="" style="height: 100%; opacity: 0; animation: fadeIn 2s forwards 1s;"
+                    onerror="this.style.display='none'">
+            </div>
+
+            <div class="hero-contact-icons"
+                style="position: absolute; bottom: 40px; right: 40px; display: flex; gap: 20px; z-index: 10;">
+                <a href="https://www.facebook.com/profile.php?id=61575838777041"
+                    style="color: white; font-size: 1.5rem; width: 50px; height: 50px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; backdrop-filter: blur(5px); transition: all 0.3s;"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="https://wa.me/+94740581318"
+                    style="color: white; font-size: 1.5rem; width: 50px; height: 50px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; backdrop-filter: blur(5px); transition: all 0.3s;"><i
+                        class="fab fa-whatsapp"></i></a>
+                <a href="https://youtube.com/@charukaweerasinghe8616?si=tpNNjrlGES4eAGvI"
+                    style="color: white; font-size: 1.5rem; width: 50px; height: 50px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; backdrop-filter: blur(5px); transition: all 0.3s;"><i
+                        class="fab fa-youtube"></i></a>
+                <a href="mailto:charukad436@gmail.com"
+                    style="color: white; font-size: 1.5rem; width: 50px; height: 50px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; backdrop-filter: blur(5px); transition: all 0.3s;"><i
+                        class="fa-regular fa-envelope"></i></a>
+            </div>
+
+            <div class="hero-top-list"
+                style="position: absolute; top: 150px; right: 10%; text-align: right; z-index: 10;">
+                <div class="list-item"
+                    style="color: var(--color-vanilla-custard); font-weight: 700; font-size: 1.5rem; margin-bottom: 10px; letter-spacing: 2px;">
+                    Infrmation and Commiunication Technology
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>
+                Charuka Weerasinghe is a dedicated Information and Communication Technology (ICT) teacher, graduated
+                from the University of Colombo, with strong expertise in both theoretical and practical ICT concepts.
+                With years of experience in teaching and mentoring students, he specializes in simplifying complex
+                topics using structured explanations and modern visualization techniques such as Mind Maps. His goal is
+                to make ICT accessible, engaging, and easy to understand for learners at all levels.
+            </p>
+            <a href="#contact" class="btn btn-primary" style="margin-top: 20px;">Contact Me</a>
+        </div>
+    </section>
+
+    <!-- Class Time Section -->
+    <section id="class-time" class="section">
+        <div class="container">
+            <h2>Class Schedules</h2>
+
+            <div class="class-cards">
+                <!-- Card 1 -->
+                <div class="class-card">
+                    <img src="img/ict.jpeg" alt="A/L ICT">
+                    <h3>2025 A/L Theory</h3>
+                    <ul>
+                        <li>Saturday 8:00 AM - 12:00 PM</li>
+                        <li>Institute of ICT</li>
+                        <li>Physical & Online</li>
+                    </ul>
+                </div>
+                <!-- Card 2 -->
+                <div class="class-card">
+                    <img src="img/ict.jpeg" alt="Revision">
+                    <h3>2024 Revision</h3>
+                    <ul>
+                        <li>Sunday 8:00 AM - 1:00 PM</li>
+                        <li>Rotary Hall, Nugegoda</li>
+                        <li>Physical Only</li>
+                    </ul>
+                </div>
+                <!-- Card 3 -->
+                <div class="class-card">
+                    <img src="img/ict.jpeg" alt="Paper Class">
+                    <h3>Advanced Paper Class</h3>
+                    <ul>
+                        <li>Tuesday 3:00 PM - 6:00 PM</li>
+                        <li>Online via Zoom</li>
+                        <li>Discussion & Marking</li>
+                    </ul>
+                </div>
+            </div>
+
+            <a href="#" class="btn btn-primary">Join Now</a>
+        </div>
+    </section>
+
+    <!-- Free Lessons Section -->
+    <section id="free-lessons" class="section">
+        <div class="container">
+            <h2>Free Lessons</h2>
+
+            <div class="lesson-cards">
+                <!-- Lesson 1 -->
+                <div class="lesson-card">
+                    <div class="video-thumbnail" data-video-id="SErAE3-TCsk">
+                        <img src="https://img.youtube.com/vi/SErAE3-TCsk/hqdefault.jpg" alt="Video Thumbnail">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <div class="lesson-card-content">
+                        <h3>Python Coding Day 7</h3>
+                    </div>
+                </div>
+                <!-- Lesson 2 -->
+                <div class="lesson-card">
+                    <div class="video-thumbnail" data-video-id="U5vmzfjQUww">
+                        <img src="https://img.youtube.com/vi/U5vmzfjQUww/hqdefault.jpg" alt="Video Thumbnail">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <div class="lesson-card-content">
+                        <h3>Python Coding Day 5</h3>
+                    </div>
+                </div>
+                <!-- Lesson 3 -->
+                <div class="lesson-card">
+                    <div class="video-thumbnail" data-video-id="R6NXzrXB4SI">
+                        <img src="https://img.youtube.com/vi/R6NXzrXB4SI/hqdefault.jpg" alt="Video Thumbnail">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <div class="lesson-card-content">
+                        <h3>Python Coding Day 6</h3>
+                    </div>
+                </div>
+                <!-- Lesson 4 -->
+                <div class="lesson-card">
+                    <div class="video-thumbnail" data-video-id="iFgaUxB8fLk">
+                        <img src="https://img.youtube.com/vi/iFgaUxB8fLk/hqdefault.jpg" alt="Video Thumbnail">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <div class="lesson-card-content">
+                        <h3>Python Coding Day 4</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mind Maps Section -->
+    <section id="mind-map">
+        <!-- Background Video -->
+        <video class="video-bg" autoplay muted loop playsinline>
+            <source src="img/mindmap_bg.mp4" type="video/mp4">
+            <!-- Fallback image if video fails or not exists -->
+            <img src="img/mindmap_bg.png" alt="Background">
+        </video>
+        <div class="mind-map-overlay"></div>
+
+        <div class="container">
+            <div class="left-div">
+                <h2>Unlock Your Potential with Mind Maps</h2>
+                <p>
+                    ICT can be overwhelming with its vast amount of reactions and theories.
+                    Our exclusive Mind Maps condense complex chapters into single, easy-to-remember visual summaries.
+                    Boost your retention and revision speed by 10x using our proven visual learning techniques.
+                </p>
+            </div>
+            <div class="right-div">
+                <ul class="mind-map-list">
+                    <li><i class="fas fa-brain"></i> Visual Memory Aids</li>
+                    <li><i class="fas fa-project-diagram"></i> Interconnected Concepts</li>
+                    <li><i class="fas fa-clock"></i> Quick Revision</li>
+                    <li><i class="fas fa-check-circle"></i> Exam Focused</li>
+                </ul>
+                <a href="#" class="btn btn-primary" style="width: 100%; text-align: center;">Try Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-logo">
+                <img src="img/logo_color_transparent.png" alt="Logo">
+                <h3>CHARUKA WEERASINGHE</h3>
+            </div>
+
+            <div class="footer-social">
+                <a href="https://www.facebook.com/profile.php?id=61575838777041"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://youtube.com/@charukaweerasinghe8616?si=tpNNjrlGES4eAGvI"><i
+                        class="fab fa-youtube"></i></a>
+            </div>
+
+            <div class="footer-links">
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#class-time">Classes</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <a href="#" class="btn btn-primary">Join Now</a>
+
+            <div class="copyright">
+                <p>Designed and Developed by Crypsys Technologies</p>
+                <!-- Powered By Crypsys Icon in Footer as requested in Splash, duplicating here for consistency -->
+                <img src="img/crypsys_icon_original.png" alt="Crypsys"
+                    style="height: 15px; margin-top: 10px; opacity: 0.5;">
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/background.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
